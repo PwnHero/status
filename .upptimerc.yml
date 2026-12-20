@@ -229,7 +229,7 @@ status-website:
     section.live-status article {
       border-radius: 12px;
       padding: 1.1rem 1.35rem;
-      background: linear-gradient(180deg, #131926 0%, #101520 100%);
+      background-color: #121826;
       border: 1px solid var(--card-border-color);
       border-left-width: 3.5px !important;
       transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
