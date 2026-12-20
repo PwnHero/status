@@ -6,24 +6,38 @@ sites:
   - name: PwnHero Main Platform
     url: https://pwnhero.com
     icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+    headers:
+      - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
   - name: Core API & Database Engine
     url: https://pwnhero.com/health/ready
     icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+    headers:
+      - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
   - name: PwnPDF Tool Suite
     url: https://pwnhero.com/resources/pwnpdf/
     icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+    headers:
+      - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
   - name: Chess Review App
     url: https://pwnhero.com/resources/chess-review/
     icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+    headers:
+      - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
   - name: Subnetting Practice Game
     url: https://pwnhero.com/resources/games/subnetting-game
     icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+    headers:
+      - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
   - name: Network Fundamentals Game
     url: https://pwnhero.com/resources/games/network-fundamentals-game
     icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+    headers:
+      - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
   - name: Exam Bank
     url: https://pwnhero.com/resources/exam-bank/
     icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+    headers:
+      - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
 
 status-website:
   cname: status.pwnhero.com
