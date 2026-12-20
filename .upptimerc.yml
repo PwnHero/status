@@ -1,31 +1,68 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# PwnHero System Status — Powered by Upptime
+owner: PwnHero
+repo: status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: PwnHero Main Platform
+    url: https://pwnhero.com
+    icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+  - name: Core API & Database Engine
+    url: https://pwnhero.com/health/ready
+    icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+  - name: PwnPDF Tool Suite
+    url: https://pwnhero.com/resources/pwnpdf/
+    icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+  - name: Chess Review App
+    url: https://pwnhero.com/resources/chess-review/
+    icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+  - name: Subnetting Practice Game
+    url: https://pwnhero.com/resources/games/subnetting-game
+    icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+  - name: Network Fundamentals Game
+    url: https://pwnhero.com/resources/games/network-fundamentals-game
+    icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+  - name: Exam Bank
+    url: https://pwnhero.com/resources/exam-bank/
+    icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.pwnhero.com
+  logoUrl: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+  faviconSvg: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
+  favicon: https://raw.githubusercontent.com/PwnHero/status/master/assets/apple-touch-icon.png
+  name: PwnHero System Status
+  theme: night
+  introTitle: "**PwnHero** System Status"
+  introMessage: Real-time operational status, historical uptime, and response time metrics for [PwnHero](https://pwnhero.com) services, core APIs, and interactive tools.
+  robotsText: |
+    User-agent: *
+    Allow: /
+  css: |
+    :root {
+      --body-background-color: #0b0e14;
+      --body-text-color: #e6edf3;
+      --card-background-color: #141923;
+      --card-border-color: #242c3c;
+      --nav-background-color: #0f131b;
+      --nav-border-bottom-color: #202736;
+      --nav-current-border-bottom-color: #f59e0b;
+      --up-border-left-color: #22c55e;
+      --tag-up-background-color: #22c55e;
+      --tag-color: #0b0e14;
+    }
+    article.up, article.down, article.degraded {
+      border-radius: 10px;
+    }
+    nav {
+      border-bottom: 1px solid var(--nav-border-bottom-color);
+    }
   navbar:
     - title: Status
       href: /
+    - title: PwnHero
+      href: https://pwnhero.com
     - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+      href: https://github.com/PwnHero/status
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+i18n:
+  footer: "© 2026 [PwnHero](https://pwnhero.com) · System Status"
