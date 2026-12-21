@@ -34,7 +34,7 @@ sites:
     headers:
       - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
   - name: Exam Bank
-    url: https://pwnhero.com/resources/exam-bank/
+    url: https://pwnhero.com/resources/exam-bank
     icon: https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg
     headers:
       - "X-Upptime-Token: $UPPTIME_WAF_TOKEN"
@@ -380,13 +380,129 @@ status-website:
         padding: 0.95rem 0.75rem !important;
       }
     }
+    .pwnhero-cst-time {
+      margin-top: 0.35rem;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.01em;
+    }
+    .pwnhero-cst-time strong {
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+  js: |
+    (function () {
+      var CACHE_KEY = "pwnhero_status_incidents_v1";
+      var CACHE_TTL = 120000;
+      var API_URL = "https://api.github.com/repos/PwnHero/status/issues?state=all&labels=status&per_page=30";
+
+      function formatCST(iso) {
+        if (!iso) return null;
+        try {
+          return new Intl.DateTimeFormat("en-US", {
+            timeZone: "Etc/GMT+6",
+            year: "numeric",
+            month: "short",
+            day: "2-digit",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: true
+          }).format(new Date(iso)) + " CST";
+        } catch (e) {
+          return iso;
+        }
+      }
+
+      function fetchIssues() {
+        try {
+          var raw = sessionStorage.getItem(CACHE_KEY);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (Date.now() - parsed.ts < CACHE_TTL && parsed.map) {
+              return Promise.resolve(parsed.map);
+            }
+          }
+        } catch (e) {}
+        return fetch(API_URL, { headers: { Accept: "application/vnd.github+json" } })
+          .then(function (r) { return r.ok ? r.json() : []; })
+          .then(function (list) {
+            var map = {};
+            if (Array.isArray(list)) {
+              list.forEach(function (i) {
+                map[String(i.number)] = {
+                  created_at: i.created_at,
+                  closed_at: i.closed_at,
+                  state: i.state
+                };
+              });
+            }
+            try {
+              sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), map: map }));
+            } catch (e) {}
+            return map;
+          })
+          .catch(function () { return {}; });
+      }
+
+      function annotate(map) {
+        if (!map) return;
+        var links = document.querySelectorAll('a[href*="/incident/"]');
+        for (var i = 0; i < links.length; i++) {
+          var a = links[i];
+          var m = (a.getAttribute("href") || "").match(/\/incident\/(\d+)/);
+          if (!m) continue;
+          var info = map[m[1]];
+          if (!info) continue;
+          var card = a.closest("article, .down, .link");
+          if (!card || card.getAttribute("data-cst-added") === "1") continue;
+          var target = card.querySelector(".f > div:first-child") || card;
+          var line = document.createElement("div");
+          line.className = "pwnhero-cst-time";
+          var detected = formatCST(info.created_at);
+          var resolved = info.closed_at ? formatCST(info.closed_at) : null;
+          line.innerHTML = resolved
+            ? "<strong>Detected:</strong> " + detected + " &nbsp;·&nbsp; <strong>Resolved:</strong> " + resolved
+            : "<strong>Detected:</strong> " + detected + " &nbsp;·&nbsp; <strong>Status:</strong> Ongoing";
+          target.appendChild(line);
+          card.setAttribute("data-cst-added", "1");
+        }
+      }
+
+      var issueMap = null;
+      function run() {
+        if (issueMap) {
+          annotate(issueMap);
+        } else {
+          fetchIssues().then(function (m) {
+            issueMap = m;
+            annotate(issueMap);
+          });
+        }
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", run);
+      } else {
+        run();
+      }
+      var timer = null;
+      new MutationObserver(function () {
+        if (timer) return;
+        timer = setTimeout(function () {
+          timer = null;
+          run();
+        }, 150);
+      }).observe(document.documentElement, { childList: true, subtree: true });
+    })();
   navbar:
     - title: Status
       href: /
     - title: PwnHero
       href: https://pwnhero.com
     - title: Exam Bank
-      href: https://pwnhero.com/resources/exam-bank/
+      href: https://pwnhero.com/resources/exam-bank
     - title: Guides
       href: https://pwnhero.com/guides
 
