@@ -112,20 +112,20 @@
     "url": "https://pwnhero.com/resources/exam-bank/",
     "icon": "https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg",
     "slug": "exam-bank",
-    "status": "down",
-    "uptime": "95.57%",
-    "uptimeDay": "95.57%",
-    "uptimeWeek": "95.57%",
-    "uptimeMonth": "95.57%",
-    "uptimeYear": "95.57%",
-    "time": 791,
-    "timeDay": 791,
-    "timeWeek": 791,
-    "timeMonth": 791,
-    "timeYear": 791,
+    "status": "up",
+    "uptime": "90.34%",
+    "uptimeDay": "90.34%",
+    "uptimeWeek": "90.34%",
+    "uptimeMonth": "90.34%",
+    "uptimeYear": "90.34%",
+    "time": 839,
+    "timeDay": 839,
+    "timeWeek": 839,
+    "timeMonth": 839,
+    "timeYear": 839,
     "dailyMinutesDown": {
       "2026-12-20": 43,
-      "2026-12-21": 0
+      "2026-12-21": 56
     }
   }
 ]
