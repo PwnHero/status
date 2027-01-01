@@ -1,7 +1,7 @@
 url: https://pwnhero.com/health/ready
-status: up
-code: 200
-responseTime: 429
-lastUpdated: 2026-12-31T03:30:10.840Z
+status: down
+code: 530
+responseTime: 60
+lastUpdated: 2027-01-01T02:26:28.162Z
 startTime: 2026-12-20T13:36:06.744Z
 generator: Upptime <https://github.com/upptime/upptime>
