@@ -182,7 +182,7 @@ status-website:
     }
 
     main > article.up::after {
-      content: "Checked every 5m";
+      content: "Checked every 10m";
       font-size: 0.78rem;
       font-weight: 500;
       color: #86efac;
