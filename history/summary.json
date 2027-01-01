@@ -5,19 +5,17 @@
     "icon": "https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg",
     "slug": "pwn-hero-main-platform",
     "status": "up",
-    "uptime": "99.58%",
-    "uptimeDay": "95.08%",
-    "uptimeWeek": "99.30%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "99.58%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 435,
     "timeDay": 381,
-    "timeWeek": 612,
+    "timeWeek": 587,
     "timeMonth": 435,
     "timeYear": 435,
-    "dailyMinutesDown": {
-      "2027-01-01": 71
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Core API & Database Engine",
@@ -25,19 +23,17 @@
     "icon": "https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg",
     "slug": "core-api-and-database-engine",
     "status": "up",
-    "uptime": "99.58%",
-    "uptimeDay": "95.09%",
-    "uptimeWeek": "99.30%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "99.58%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 558,
     "timeDay": 311,
-    "timeWeek": 522,
+    "timeWeek": 529,
     "timeMonth": 558,
     "timeYear": 558,
-    "dailyMinutesDown": {
-      "2027-01-01": 71
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "PwnPDF Tool Suite",
@@ -45,19 +41,17 @@
     "icon": "https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg",
     "slug": "pwn-pdf-tool-suite",
     "status": "up",
-    "uptime": "99.58%",
-    "uptimeDay": "95.11%",
-    "uptimeWeek": "99.30%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "99.58%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 327,
     "timeDay": 341,
-    "timeWeek": 453,
+    "timeWeek": 439,
     "timeMonth": 327,
     "timeYear": 327,
-    "dailyMinutesDown": {
-      "2027-01-01": 70
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Chess Review App",
@@ -65,19 +59,17 @@
     "icon": "https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg",
     "slug": "chess-review-app",
     "status": "up",
-    "uptime": "99.58%",
-    "uptimeDay": "95.12%",
-    "uptimeWeek": "99.30%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "99.58%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 382,
     "timeDay": 346,
-    "timeWeek": 469,
+    "timeWeek": 457,
     "timeMonth": 382,
     "timeYear": 382,
-    "dailyMinutesDown": {
-      "2027-01-01": 70
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Subnetting Practice Game",
@@ -85,19 +77,17 @@
     "icon": "https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg",
     "slug": "subnetting-practice-game",
     "status": "up",
-    "uptime": "99.58%",
-    "uptimeDay": "95.13%",
-    "uptimeWeek": "99.30%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "99.58%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 382,
     "timeDay": 337,
-    "timeWeek": 458,
+    "timeWeek": 455,
     "timeMonth": 382,
     "timeYear": 382,
-    "dailyMinutesDown": {
-      "2027-01-01": 70
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Network Fundamentals Game",
@@ -105,19 +95,17 @@
     "icon": "https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg",
     "slug": "network-fundamentals-game",
     "status": "up",
-    "uptime": "99.58%",
-    "uptimeDay": "95.14%",
-    "uptimeWeek": "99.31%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "99.58%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 350,
     "timeDay": 347,
-    "timeWeek": 485,
+    "timeWeek": 477,
     "timeMonth": 350,
     "timeYear": 350,
-    "dailyMinutesDown": {
-      "2027-01-01": 70
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Exam Bank",
@@ -125,18 +113,16 @@
     "icon": "https://raw.githubusercontent.com/PwnHero/status/master/assets/icon.svg",
     "slug": "exam-bank",
     "status": "up",
-    "uptime": "99.58%",
-    "uptimeDay": "95.16%",
-    "uptimeWeek": "99.31%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "99.58%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 576,
     "timeDay": 386,
-    "timeWeek": 540,
+    "timeWeek": 494,
     "timeMonth": 576,
     "timeYear": 576,
-    "dailyMinutesDown": {
-      "2027-01-01": 70
-    }
+    "dailyMinutesDown": {}
   }
 ]
